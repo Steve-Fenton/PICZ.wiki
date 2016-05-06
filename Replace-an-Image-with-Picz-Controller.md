@@ -11,6 +11,8 @@ The replacement code is:
          "100vw",
          new { alt = "Mountain Reflection" })
 
+## More Information
+
 The first argument is simply the URL that you had in the src attribute already:
 
     "~/Content/landscape-mountains-nature-lake.jpeg"
