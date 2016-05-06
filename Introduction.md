@@ -21,3 +21,10 @@ You can use Picz in one of the following ways:
 
  - Replace an img tag
  - Replace a background image
+
+## How it Works
+
+Using the Picz HTML helper generates a responsive image based on a single image you 
+have on your website. The source URLs for all of the image in the responsive image 
+set are modified to point at a special controller action that will generate and cache 
+images of the correct size.
