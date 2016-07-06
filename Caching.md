@@ -1,3 +1,12 @@
+## Cache Duration
+
+Picz used your configured hours to keep images for a certain time. As an alternative, you can pass a short hash for the image, which will provide two benefits:
+
+ - Faster time to live; cached images will be invalidated faster
+ - Longer time on disk; generated files will be kept longer, saving you CPU
+
+Simply pass a hash when you call the HTML helper (you may use any method you like to generate the hash).
+
 ## Disk Cache Size
 
 Depending on your usage, you may wish to calculate the potential size of the cache.
