@@ -1,3 +1,25 @@
+## Example Config
+
+    <!-- Disk path for cache -->
+    <add key="PiczCachePath" value="C:\Temp\ImageCache\" />
+
+    <!-- Optional Configuration -->
+    
+    <!-- Number of hours to keep the images -->
+    <!--<add key="PiczCacheDurationHours" value="48" />-->
+    
+    <!-- The MVC route for the picz controller -->
+    <!--<add key="PiczRoute" value="picz" />-->
+
+    <!-- The set of sizes to use -->
+    <!--<add key="PiczSizes" value="3000,1500,750,375" />-->
+
+    <!-- Backgrounds breakpoints are n percent smaller than image sizes -->
+    <!--<add key="PiczBackgroundAdjustmentPercent" value="10" />-->
+
+    <!-- Set the compression quality, default is 90 -->
+    <!--<add key="PiczQuality" value="60" />-->
+
 ## Overriding Default Route
 
 Picz uses the following route by default:
